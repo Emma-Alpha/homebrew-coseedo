@@ -1,17 +1,17 @@
 class Coseedo < Formula
   desc "Terminal client for Coseedo"
   homepage "https://www.coseedo.com/"
-  version "1.0.16"
+  version "1.0.17"
 
   on_macos do
-    url "https://static.coseedo.com/coseedo-cli/1.0.16/coseedo-cli-1.0.16-darwin-arm64.tar.gz"
-    sha256 "487f5b4e847e635fabc6b62b1775b7a5284e4acf45059b37c522c14980fe345a"
+    url "https://static.coseedo.com/coseedo-cli/1.0.17/coseedo-cli-1.0.17-darwin-arm64.tar.gz"
+    sha256 "2656a096ac27ec1a8377608771954c4ca101b4b49b631f567589654c0057ef9f"
     depends_on arch: :arm64
   end
 
   on_linux do
-    url "https://static.coseedo.com/coseedo-cli/1.0.16/coseedo-cli-1.0.16-linux-x64.tar.gz"
-    sha256 "dde78e38a80b438f0edc1e9c0f06dd4921628a347e2431d30064cbd6884c95bd"
+    url "https://static.coseedo.com/coseedo-cli/1.0.17/coseedo-cli-1.0.17-linux-x64.tar.gz"
+    sha256 "96c781c2df83dfcef0082717731af0f15166b942c3362d10fdd59444b1afc632"
     depends_on arch: :x86_64
   end
 
@@ -21,6 +21,7 @@ class Coseedo < Formula
   end
 
   test do
-    assert_equal "coseedo #{version}", shell_output("#{bin}/coseedo --version").lines.first.chomp
+    assert_equal "coseedo #{version}", shell_output("#{bin}/coseedo --version").chomp
+    assert_equal "coseedo #{version}", shell_output("#{libexec}/libexec/engine/bin/coseedo --version").chomp
   end
 end

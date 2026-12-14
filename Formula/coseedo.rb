@@ -1,17 +1,17 @@
 class Coseedo < Formula
   desc "Terminal client for Coseedo"
   homepage "https://www.coseedo.com/"
-  version "1.0.14"
+  version "1.0.15"
 
   on_macos do
-    url "https://static.coseedo.com/coseedo-cli/1.0.14/coseedo-cli-1.0.14-darwin-arm64.tar.gz"
-    sha256 "bd5e51dc49853789b62c2111a6e267533b677752bda0de8c9e86520317910388"
+    url "https://static.coseedo.com/coseedo-cli/1.0.15/coseedo-cli-1.0.15-darwin-arm64.tar.gz"
+    sha256 "166de38e2ddf19ce16bcb1d3c9ebefa4157ab5935c872e814eb243143dd1d8e2"
     depends_on arch: :arm64
   end
 
   on_linux do
-    url "https://static.coseedo.com/coseedo-cli/1.0.14/coseedo-cli-1.0.14-linux-x64.tar.gz"
-    sha256 "1cf7b2bc56c03a91986cfaf78ccea5994557af499d545cf047d6f2cfd71aeb0e"
+    url "https://static.coseedo.com/coseedo-cli/1.0.15/coseedo-cli-1.0.15-linux-x64.tar.gz"
+    sha256 "0498f8e97174d25cb572bc257fd035001f5c78b572f0ab77a10fb6e29e218919"
     depends_on arch: :x86_64
   end
 
